@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE-B Time Table</title>
+    
+    <!--
+        <style>
+         .la { background-color: #916f09; }
+    </style>
+    -->
+  
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f3;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h2 {
+            color: #110101;
+            margin-bottom: 20px;
+        }
+        table {
+            width: 90%;
+            max-width: 1000px;
+            border-collapse: collapse;
+            background-color: #f8f4f4;
+            box-shadow: 0 4px 8px rgba(20, 20, 20, 0.1);
+        }
+        th, td {
+            border: 1px solid #fd0808;
+            padding: 12px 15px;
+            text-align: center;
+        }
+        th {
+            background-color: #ecbfbf;
+            color: black;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #aee0ba;
+        }
+        .break {
+            background-color: #e2cc87;
+            font-weight: bold;
+            color: #856404;
+        }
+        .day-col {
+            font-weight: bold;
+            background-color: #c5dbf7;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSE-B TIME TABLE</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Day / Time</th>
+                <th>08:55 - 09:45<br><br>Slot 1</th>
+                <th>09:45 - 10:35<br><br>Slot 2</th>
+                <th>10:35 - 10:45</th>
+                <th>10:45 - 11:35<br><br>Slot 3</th>
+                <th>11:35 - 12:25<br><br>Slot 4</th>
+                <th>12:25 - 01:15<br><br>Slot 5</th>
+                <th>01:15 - 02:10</th>
+                <th>02:10 - 03:00<br><br>Slot 6</th>
+                <th>03:00 - 03:10</th>
+                <th>03:10 - 04:00<br><br>Slot 7</th>
+                <th>04:00 - 04:50<br><br>Slot 8</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="day-col">Monday</td>
+                <td>Discrete Math</td>
+                <td>Modern Physics</td>
+                <td class="break" rowspan="5">Short<br>Break</td>
+                <td>Linear Algebra</td>
+                <td>Counselling</td>
+                <td>User Interface Design</td>
+                <td class="break" rowspan="5">Lunch<br>Break</td>
+                <td>Library</td>
+                <td class="break" rowspan="5">Short<br>Break</td>
+                <td class="same" colspan="2">Sports</td>
+            </tr>
+            <tr>
+                <td class="day-col">Tuesday</td>
+                <td class="same" colspan="2">Object Oriented Programming
+                <td>Linear Algebra</td>
+                <td>Discrete Math</td>
+                <td>Glimpses of Glorious India</td>
+                <td>Library</td>
+                <td class="same" colspan="2">Sports</td>
+            </tr>
+            <tr>
+                <td class="day-col">Wednesday</td>
+                <td class="same" colspan="2">User Interface Design Lab
+                <td>Object Oriented Programming</td>
+                <td>Modern Physics</td>
+                <td>Library</td>
+                <td>Discrete Math Lab</td>
+                <td>Discrete Math Lab</td>
+                <td>Sports</td>
+            </tr>
+            <tr>
+                <td class="day-col">Thursday</td>
+                <td>Linear Algebra</td>
+                <td>Manufacturing Practice Lab (BYOD)</td>
+                <td class="same" colspan="2">Manufacturing Practice Lab (BYOD)</td>
+                <td>Discrete Math</td>
+                <td>Object Oriented Programming</td>
+                <td>Glimpses of Glorious India (BYOD)</td>
+                <td>Library</td>
+            </tr>
+            <tr>
+                <td class="day-col">Friday</td>
+                <td>Modern Physics</td>
+                <td>Object Oriented Programming</td>
+                <td>Glimpses of Glorious India</td>
+                <td>User Interface Design</td>
+                <td>Counselling</td>
+                <td>Library</td>
+                <td class="same" colspan="2">Linear Algebra Lab
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
